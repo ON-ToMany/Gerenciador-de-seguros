@@ -34,12 +34,6 @@ src/
 └── app.module.ts     # Módulo raiz
 ```
 
-## ⚙️ Pré-requisitos
-
-- [Node.js](https://nodejs.org/) (v16 ou superior)
-- [MySQL](https://www.mysql.com/)
-- [NPM](https://www.npmjs.com/) ou Yarn
-
 ## 🔧 Instalação e Configuração
 
 1. **Clone o repositório**:
@@ -69,20 +63,6 @@ npm run start:dev
 ```
 A API estará disponível em `http://localhost:4000` (ou a porta configurada no `main.ts`).
 
-## 🧪 Testes
-
-O projeto utiliza Jest para testes:
-```bash
-# Rodar todos os testes
-npm run test
-
-# Modo watch
-npm run test:watch
-```
-
-## 📄 Documentação da API
-
-Você pode encontrar os arquivos para importação no **Insomnia** na pasta `Insomnia/` na raiz do projeto para testar os endpoints da API.
 
 ---
 <p align="center">
