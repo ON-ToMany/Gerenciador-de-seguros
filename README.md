@@ -1,68 +1,98 @@
-# Ion Guard - Gerenciador de Seguros de E-bikes 🚲🛡️
+<div align="center">
 
-<p align="center">
-  <img src="images/Icone_IonGuard.png" alt="Ion Guard Logo" width="300">
-</p>
+<img src="images/Icone_IonGuard.png" width="180"/>
 
-O **Ion Guard** é um sistema de gerenciamento de apólices de seguro para bicicletas elétricas (e-bikes). Desenvolvido com uma arquitetura moderna em **NestJS**, o projeto oferece uma API robusta para controle de contratos, valores e vigência de seguros.
+# 🚲🛡️ Ion Guard
 
-## 🚀 Funcionalidades
+> Proteção inteligente para e-bikes com tecnologia e eficiência.
 
-- **Gestão de Apólices**: Cadastro, consulta, atualização e remoção de apólices de seguro.
-- **Controle de Vigência**: Acompanhamento de datas de início e fim dos planos.
-- **Gestão Financeira**: Armazenamento de valores dos planos com precisão decimal.
-- **Validação de Dados**: Garantia de integridade com `class-validator` e `class-transformer`.
+</div>
 
-## 🛠️ Tecnologias Utilizadas
+---
 
-- **Framework**: [NestJS](https://nestjs.com/) (Node.js)
-- **Linguagem**: TypeScript
-- **Banco de Dados**: MySQL
-- **ORM**: TypeORM
-- **Validação**: Class-Validator & Class-Transformer
+## 🚀 Sobre o Projeto
+
+O **Ion Guard** é uma API desenvolvida para gerenciar apólices de seguro voltadas para bicicletas elétricas (e-bikes).
+
+O sistema permite o controle completo de contratos, valores e vigência, garantindo organização, segurança e confiabilidade no gerenciamento de seguros.
+
+---
+
+## 🎯 Objetivo
+
+- Gerenciar apólices de seguro de e-bikes  
+- Controlar vigência de contratos  
+- Garantir integridade dos dados  
+- Facilitar a gestão financeira dos planos  
+
+---
+
+## 🧠 Funcionalidades
+
+- 📄 Cadastro de apólices  
+- 🔍 Consulta de seguros  
+- ✏️ Atualização de dados  
+- ❌ Remoção de apólices  
+- 📅 Controle de vigência (início e fim)  
+- 💰 Gestão de valores com precisão decimal  
+- 🔐 Validação de dados  
+
+---
+
+## ⚙️ Tecnologias
+
+### 💻 Backend  
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts" />
+
+### 🗄️ Banco de Dados  
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+### 🔄 ORM  
+<img src="https://img.shields.io/badge/TypeORM-ORM-FE0803?style=for-the-badge" />
+
+### 🔐 Validação  
+<img src="https://img.shields.io/badge/Class--Validator-Validation-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Class--Transformer-Data%20Transform-purple?style=for-the-badge" />
+
+### 🛠️ Ferramentas  
+<img src="https://skillicons.dev/icons?i=git" />
+
+---
+
+## 🏗️ Arquitetura
+
+O projeto segue padrões modernos de desenvolvimento backend:
+
+- 🌐 API RESTful  
+- 🧩 Arquitetura modular (NestJS)  
+- 🔄 Separação de responsabilidades (Controller, Service, Entity)  
+- 📦 Organização por módulos  
+- 🗄️ Integração com banco relacional  
+
+---
 
 ## 📁 Estrutura do Projeto
 
 ```text
 src/
 ├── apolice/           # Módulo principal de seguro
-│   ├── controllers/  # Camada de entrada (HTTP)
-│   ├── entities/     # Modelagem do banco de dados (tb_apolice)
+│   ├── controllers/  # Camada HTTP
+│   ├── entities/     # Modelos do banco (tb_apolice)
 │   ├── services/     # Regras de negócio
 │   └── apolice.module.ts
-├── main.ts           # Ponto de entrada da aplicação
+├── main.ts           # Entry point
 └── app.module.ts     # Módulo raiz
 ```
+```
+# Clonar repositório
+git clone https://github.com/ON-ToMany/Gerenciador-de-seguros.git
 
-## 🔧 Instalação e Configuração
+# Instalar dependências
+npm install
 
-1. **Clone o repositório**:
-   ```bash
-   git clone https://github.com/seu-usuario/Gerenciador-de-Seguros.git
-   cd Gerenciador-de-Seguros
-   ```
-
-2. **Instale as dependências**:
-   ```bash
-   npm install
-   ```
-
-3. **Configure o Banco de Dados**:
-   - Certifique-se de que o MySQL está rodando.
-   - Execute o script SQL localizado em `SQL/db_seguradora_ion_guard.sql` para criar o banco e as tabelas iniciais:
-     ```bash
-     mysql -u seu_usuario -p < SQL/db_seguradora_ion_guard.sql
-     ```
-   - *Nota: Caso precise ajustar as credenciais de conexão, verifique o arquivo `src/app.module.ts` (ou arquivo de ambiente, se disponível).*
-
-## 🏃 Executando a Aplicação
-
-Para iniciar o servidor em modo de desenvolvimento:
-```bash
+# Rodar projeto
 npm run start:dev
 ```
-A API estará disponível em `http://localhost:4000` (ou a porta configurada no `main.ts`).
-
 
 ---
 <p align="center">
@@ -70,5 +100,5 @@ A API estará disponível em `http://localhost:4000` (ou a porta configurada no 
 </p>
 
 <p align="center">
-  <img src="images/Logo.png" alt="ONEtoMany" width="300">
+<img width="300" height="400" alt="onetomany" src="https://github.com/user-attachments/assets/66ceac0b-c09f-4317-b576-a4962622abfc" />
 </p>
